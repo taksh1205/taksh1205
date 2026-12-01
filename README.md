@@ -13,6 +13,7 @@ deterministic check behind every number and a human approval behind every action
 | Project | What it is | Measured result |
 |---|---|---|
 | [**AgentOS**](https://github.com/taksh1205/agentos) | Five-agent LangGraph system (planner, research, data, action, verifier) over 11 MCP tools, pgvector RAG and digest-bound human approvals | A 4-bit **Qwen3-4B on CPU matched GPT-4.1-mini (83.3% each)** on a frozen held-out benchmark; **0 unapproved writes in 333 live runs** |
+| [**HeartStrings**](https://github.com/taksh1205/heartstrings-ai) | Local-first family-memory platform I founded: an LLM interviewer, a Whisper/OCR memory vault, and a Memory Companion that answers only with quoted evidence (cross-encoder, SQuAD2 QA, NLI, Qwen3-4B judge) | On unseen questions, abstention on unanswerable ones rose **28% → 92%** and overall accuracy **38% → 88%**; real models verified in CI |
 | [**Easy Route Auto AI**](https://github.com/taksh1205/easy-route-auto-ai) | LLM car-rental assistant from my internship: the model proposes a typed plan, the server decides; hybrid retrieval over policy documents | Live planner **11/11** on the frozen release set after targeted fixes; **0 unsafe outcomes** across all suites |
 | [**RoboSentinel AI**](https://github.com/taksh1205/robosentinel-ai) | Robot video anomaly-detection research platform: neural visual memory, CNN review and conformal calibration, with timestamped evidence | 40/40 represented anomalies reviewed at 2/40 normal-frame reviews; failure cases (unfamiliar shapes) reported, not hidden |
 | [**Avatar Vision**](https://github.com/taksh1205/avatar-computer-vision) | Computer-vision feature engineering and research-data integrity tooling for a human–robot interaction study | OpenCV feature pipeline with provenance audits; CI on Python 3.11–3.13 |
@@ -36,6 +37,6 @@ deterministic check behind every number and a human approval behind every action
 
 - **Undergraduate Research Assistant, ASU**: VLM-based perception-failure analysis for an autonomous delivery robot; computer-vision feature pipelines for human–robot interaction research
 - **AI Intern, Easy Route Auto (Tempe, AZ)**: LLM customer assistant with RAG over inventory, records and scheduling
-- **Founder, HeartStrings**: AI digital-legacy platform (multimodal interviews, source-grounded memory)
+- **Founder, [HeartStrings](https://github.com/taksh1205/heartstrings-ai)**: AI digital-legacy platform (multimodal interviews, source-grounded memory)
 
 📫 [LinkedIn](https://www.linkedin.com/in/taksh-pathak)
