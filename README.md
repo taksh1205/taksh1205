@@ -54,7 +54,10 @@ pipelines with a deterministic check behind every number and a human approval be
 
 #### Experience
 
-- **Capstone Engineer, DigiClips (ASU Capstone, Fall 2026)**: build-and-deployment team for a media-monitoring platform on AWS Lightsail; audited every Amazon SES identity across two regions, found the account still in the SES sandbox, and presented fixes to the sponsors *(sponsor code is private)*
+- **Capstone Engineer, DigiClips (ASU Capstone, Fall 2026)**: five-person deployment team for a media-monitoring platform on AWS Lightsail, working with industry sponsors across 5 Scrum sprints *(sponsor code is private)*
+  - **I owned email reliability:** audited every Amazon SES identity across two AWS regions (57 active, 11 left over), traced missing user emails to the account still running in the SES sandbox, confirmed the sender with a test send, and presented the fix plan to the sponsors
+  - **I also:** reviewed the SES verification script's validation and dry-run safety, coordinated repository access and work with other capstone teams, and wrote the semester progress report
+  - **Team delivered:** a verified production build, read-only pre-deployment checks, a registration-email bug fix with unit tests, a GitHub branching guide for all capstone teams, and a rollback-ready deployment plan
 - **Undergraduate Research Assistant, ASU**: VLM-based perception-failure analysis for an autonomous delivery robot; computer-vision feature pipelines for human–robot interaction research
 - **AI Intern, Easy Route Auto (Tempe, AZ, May–Aug 2025)**: LLM customer assistant with RAG over inventory, records and scheduling
 - **Founder, [HeartStrings](https://github.com/taksh1205/heartstrings-ai)**: AI digital-legacy platform (multimodal interviews, source-grounded memory)
